@@ -5,7 +5,7 @@
 * [UML Diagram](link)
 * Branch creation, merge and rebase can all be seen on the main [Github page](https://github.com/tavi22/Reseller) of the project
 * Unit Testing:
-* Bug reporting and bug solving is present on the [Trello page], under the Bugs/Solved Bugs segments
+* Bug reporting and bug solving is present on the [Trello page](https://trello.com/b/7KaIS3LS/proiect-mds), under the Bugs/Solved Bugs segments
 * Since the project is done in Android Studio, we used their default build tool, Gradle
 * Refactoring/Code standards:
 * In the design patterns department we worked with the following:
