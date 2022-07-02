@@ -1,18 +1,16 @@
-1. As a buyer, I want to have a wishlist of my favorite clothes.  
-2. As a buyer, I want to be able to search specific items.  
-3. As a buyer, I want to be able to follow vendors I like.  
-4. As a buyer, I would like to thrift clothes for ethical reasons.  
-5. As a buyer, I would enjoy having a vast diversity of clothes I can choose from.  
-6. As a buyer, I would enjoy having the possibility to explore new sellers and styles.  
-7. As a buyer, I would like to have the possibility to negotiate the price directly with the seller.  
-8. As a college student, I would like to buy cheap clothes.  
-9. As a college student, I would like to sell my old clothes in order to make extra money.  
-10. As an entrepreneur, I would like for my clothing items to get more exposure.  
-11. As a hustler, I would like to make some money buying and selling clothes.  
-12. As a collector of high-end clothes, I would like to buy authentic one of a kind pieces.  
-13. As a vintage collector, I would like to buy genuine pieces from old collections.  
-14. As a seller, I would like to sell clothes to a variety of potential buyers.  
-15. As a seller, I would enjoy having a messaging system for direct communication with the buyer.  
+1. As an organized teen, it would be useful if I would have a wishlist to save my favorite clothes.  
+2. As a fashion influencer, I would enjoy having a vast diversity of clothes I can choose from.  
+3. As a negotiator, I would like to have the possibility to tal to the seller about the price directly.  
+4. As an user, I want an app that lets me search specific items easily.  
+5. As a person always open to new things, it would be perfect to have the possibility to explore new styles and sellers.  
+6. As a broke college student, I want to easily sell my old clothes on an organized profile.  
+7. As an consecrated seller, I would love for my clothing items to get more exposure.  
+8. As a curious person, I want to see who liked and commented on my posts.     
+9. As someone who wants to select my audience, I want to be able to delete offensive comments on my posts.
+10. As an organized seller, I want to delete the posts with the clothes I sold.
+11. As an user, I want to be able personalize my profile with a profile picture and a descriptive bio.
+12. As a buyer, I want to see the posts of the sellers I follow in my feed.
+13. As a dedicated sellers, I want to see on my profile how many people follow me.
 
 
 
