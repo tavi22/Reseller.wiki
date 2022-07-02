@@ -10,7 +10,7 @@
 10. As an organized seller, I want to delete the posts with the clothes I sold.
 11. As an user, I want to be able personalize my profile with a profile picture and a descriptive bio.
 12. As a buyer, I want to see the posts of the sellers I follow in my feed.
-13. As a dedicated sellers, I want to see on my profile how many people follow me.
+13. As a dedicated seller, I want to see on my profile how many people follow me.
 
 
 
