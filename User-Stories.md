@@ -1,6 +1,6 @@
 1. As an organized teen, it would be useful if I would have a wishlist to save my favorite clothes.  
 2. As a fashion influencer, I would enjoy having a vast diversity of clothes I can choose from.  
-3. As a negotiator, I would like to have the possibility to tal to the seller about the price directly.  
+3. As a negotiator, I would like to have the possibility to talk to the seller about the price directly.  
 4. As an user, I want an app that lets me search specific items easily.  
 5. As a person always open to new things, it would be perfect to have the possibility to explore new styles and sellers.  
 6. As a broke college student, I want to easily sell my old clothes on an organized profile.  
