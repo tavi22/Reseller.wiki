@@ -8,7 +8,7 @@
 8. As a curious person, I want to see who liked and commented on my posts.     
 9. As someone who wants to select my audience, I want to be able to delete offensive comments on my posts.
 10. As an organized seller, I want to delete the posts with the clothes I sold.
-11. As an user, I want to be able personalize my profile with a profile picture and a descriptive bio.
+11. As an user, I want to be able to personalize my profile with a profile picture and a descriptive bio.
 12. As a buyer, I want to see the posts of the sellers I follow in my feed.
 13. As a dedicated seller, I want to see on my profile how many people follow me.
 
