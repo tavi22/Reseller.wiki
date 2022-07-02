@@ -4,7 +4,7 @@
 4. As an user, I want an app that lets me search specific items easily.  
 5. As a person always open to new things, it would be perfect to have the possibility to explore new styles and sellers.  
 6. As a broke college student, I want to easily sell my old clothes on an organized profile.  
-7. As an consecrated seller, I would love for my clothing items to get more exposure.  
+7. As a consecrated seller, I would love for my clothing items to get more exposure.  
 8. As a curious person, I want to see who liked and commented on my posts.     
 9. As someone who wants to select my audience, I want to be able to delete offensive comments on my posts.
 10. As an organized seller, I want to delete the posts with the clothes I sold.
