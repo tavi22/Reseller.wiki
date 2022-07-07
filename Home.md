@@ -7,7 +7,7 @@
 * Unit Testing:
 * Bug reporting and bug solving is present on the [Trello page](https://trello.com/b/7KaIS3LS/proiect-mds), under the Bugs/Solved Bugs segments
 * Since the project is done in Android Studio, we used their default build tool, Gradle
-* Refactoring/Code standards:
+* Refactoring/Code standards: packing and structuring according to the design patterns chosen
 * In the design patterns department we worked with the following:
   * Adapter (Structural Pattern) - sort of a connector between two incompatible interfaces (use case: chat profiles, list profiles, post item etc.)
   * Observer (Behavioural Pattern) - listens for changes and notifies dependants when something happens (use case: likes/follow/notifications)
