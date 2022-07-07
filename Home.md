@@ -1,5 +1,6 @@
 # Implementation of project requirements.
 
+* [Live Demo](https://youtu.be/jvdVvgtJWCQ)
 * [User stories](https://github.com/tavi22/Clothes-Resell/wiki/User-Stories)  
 * [Backlog](https://trello.com/b/7KaIS3LS/proiect-mds)
 * [UML Diagram](https://tinyurl.com/mvdv29kk)
